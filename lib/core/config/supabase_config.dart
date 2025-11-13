@@ -1,12 +1,8 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 class SupabaseConfig {
-  // TODO: Supabase projenizden alacağınız bilgileri buraya ekleyin
-  // https://app.supabase.com adresinden projenizi oluşturup
-  // Settings > API bölümünden URL ve anon key bilgilerini alabilirsiniz
-
-  static const String supabaseUrl = 'YOUR_SUPABASE_URL';
-  static const String supabaseAnonKey = 'YOUR_SUPABASE_ANON_KEY';
+  static const String supabaseUrl = 'https://xvmdizdlodfxeolchzvn.supabase.co';
+  static const String supabaseAnonKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inh2bWRpemRsb2RmeGVvbGNoenZuIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjMwMzUyNjUsImV4cCI6MjA3ODYxMTI2NX0.wjL2SJvKjgnAikKt2l4IYlAwMQjM0XhYWL1QEmQQmts';
 
   static Future<void> initialize() async {
     await Supabase.initialize(
